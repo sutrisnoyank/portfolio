@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Sutrisno</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f4f7fa;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      font-family: 'Open Sans', sans-serif;
+      color: #333;
+    }
+    .cv-container {
+      max-width: 1100px;
+      width: 100%;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+    }
+    /* Kolom Kiri */
+    .sidebar {
+      background: #1a2a4a;
+      color: white;
+      padding: 30px 20px;
+    }
+    .sidebar h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 28px;
+      margin-bottom: 4px;
+    }
+    .sidebar .subtitle {
+      font-size: 13px;
+      opacity: 0.8;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+    .sidebar .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border-bottom: 2px solid #d4a843;
+      padding-bottom: 6px;
+      margin: 20px 0 12px;
+    }
+    .sidebar .info-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+    .sidebar .info-item i {
+      width: 20px;
+      color: #d4a843;
+    }
+    .sidebar .tech-list {
+      list-style: none;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .sidebar .tech-list li::before {
+      content: "▸ ";
+      color: #d4a843;
+      font-weight: bold;
+    }
+    /* Kolom Kanan */
+    .main {
+      padding: 30px 30px 30px 25px;
+    }
+    .main .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #1a2a4a;
+      border-bottom: 3px solid #d4a843;
+      padding-bottom: 6px;
+      margin: 20px 0 12px;
+    }
+    .main .section-title:first-of-type { margin-top: 0; }
+    .job {
+      margin-bottom: 18px;
+    }
+    .job h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      color: #1a2a4a;
+    }
+    .job .meta {
+      font-size: 13px;
+      color: #666;
+      margin: 2px 0 6px;
+    }
+    .job .meta i { margin-right: 6px; }
+    .job ul {
+      list-style: none;
+      font-size: 13px;
+      line-height: 1.6;
+      margin-left: 8px;
+    }
+    .job ul li::before { content: "✓ "; color: #1a2a4a; font-weight: bold; }
+    .project-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .project-card {
+      background: #f8faff;
+      border-left: 4px solid #d4a843;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+    .project-card h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      color: #1a2a4a;
+      margin-bottom: 4px;
+    }
+    .project-card .tech {
+      color: #1a2a4a;
+      background: #e0e7f0;
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      margin: 4px 0;
+    }
+    .project-card .role {
+      font-weight: 600;
+      color: #d4a843;
+    }
+    @media (max-width: 700px) {
+      .cv-container { grid-template-columns: 1fr; }
+      .project-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="cv-container">
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h1>Sutrisno</h1>
+    <div class="subtitle">Software Developer & System Analyst</div>
+
+    <div class="section-title">Data Pribadi</div>
+    <div class="info-item"><i class="fas fa-graduation-cap"></i> SMK N 1 Batang</div>
+    <div class="info-item"><i class="fas fa-birthday-cake"></i> 35 tahun</div>
+    <div class="info-item"><i class="fas fa-flag"></i> Indonesia</div>
+    <div class="info-item"><i class="fas fa-heart"></i> Menikah</div>
+    <div class="info-item"><i class="fas fa-venus-mars"></i> Laki-laki</div>
+    <div class="info-item"><i class="fas fa-map-marker-alt"></i> Wirosari 2, Sambong, Batang</div>
+    <div class="info-item"><i class="fas fa-briefcase"></i> >10 tahun pengalaman</div>
+
+    <div class="section-title">Kualifikasi Teknis</div>
+    <div class="tech-list">
+      <li><strong>Teknologi:</strong> C, MVC, PHP, HTML, CSS, JS, jQuery, Java</li>
+      <li><strong>Database:</strong> MS SQL Server, MSSQL, Oracle, MySQL</li>
+      <li><strong>Tools:</strong> VS 2008, MySQL Workbench, Navicat, Netbeans, iReport, VS Code, Git, Trello, Odoo</li>
+      <li><strong>OS:</strong> Linux Ubuntu, Windows, CentOS, macOS</li>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <!-- Pengalaman Kerja -->
+    <div class="section-title"><i class="fas fa-briefcase" style="margin-right: 8px;"></i>Pengalaman Kerja</div>
+
+    <div class="job">
+      <h3>Software Developer</h3>
+      <div class="meta"><i class="fas fa-building"></i> CV Consistech Solution – Kalimantan Selatan</div>
+      <div class="meta"><i class="fas fa-calendar-alt"></i> Sept 2019 – Sekarang</div>
+      <ul>
+        <li>Merancang perangkat lunak untuk layanan perawatan, modernisasi, monitoring, dan end-to-end.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>System Analyst</h3>
+      <div class="meta"><i class="fas fa-building"></i> PT Kreasi Satu Algoritma – Jakarta</div>
+      <div class="meta"><i class="fas fa-calendar-alt"></i> Jan 2016 – Sept 2019</div>
+      <ul>
+        <li>Memberikan arahan teknis ke business analyst dan klien.</li>
+        <li>Memimpin tim teknis selama pengembangan proyek.</li>
+        <li>Mengelola sumber daya dan menyusun jadwal teknis.</li>
+        <li>Membuat dokumen teknis panduan pengembangan.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Database Administrator</h3>
+      <div class="meta"><i class="fas fa-building"></i> PT Cipta Aplika Nusantara – Tangerang</div>
+      <div class="meta"><i class="fas fa-calendar-alt"></i> Jan 2015 – Jan 2016</div>
+      <ul>
+        <li>Mengelola dan memonitor aturan mesin basis data.</li>
+        <li>Membuat skema basis data dan query.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Developer</h3>
+      <div class="meta"><i class="fas fa-building"></i> PT Cipta Aplika Nusantara – Tangerang</div>
+      <div class="meta"><i class="fas fa-calendar-alt"></i> Nov 2013 – Jan 2015</div>
+      <ul>
+        <li>Berpartisipasi dalam pengembangan proyek dan menyelesaikan tugas tepat waktu.</li>
+        <li>Membimbing programmer junior.</li>
+      </ul>
+    </div>
+
+    <!-- Proyek Terpilih -->
+    <div class="section-title"><i class="fas fa-project-diagram" style="margin-right: 8px;"></i>Proyek Terpilih</div>
+    <div class="project-grid">
+      <div class="project-card">
+        <h4>Ready Partner Odoo ERP</h4>
+        <div class="role">Developer</div>
+        <div class="tech">Odoo ERP</div>
+        <div>Kustomisasi Odoo Community.</div>
+      </div>
+      <div class="project-card">
+        <h4>Simedic-Plus & Eiyo Pos</h4>
+        <div class="role">System Analyst & Backend</div>
+        <div class="tech">PHP, JS, Oracle, Java</div>
+        <div>Sistem informasi klinik (Web, Android, iOS).</div>
+      </div>
+      <div class="project-card">
+        <h4>AMAN APTU SESJEN</h4>
+        <div class="role">Developer</div>
+        <div class="tech">PHP, JS, Oracle, Java</div>
+        <div>Sistem pemerintahan (Web, Android, iOS).</div>
+      </div>
+      <div class="project-card">
+        <h4>Siaga HRIS & Payroll – Dapen BI</h4>
+        <div class="role">System Analyst & Backend</div>
+        <div class="tech">PHP, JS, C#, Oracle</div>
+        <div>HRIS dan penggajian.</div>
+      </div>
+      <div class="project-card">
+        <h4>SLIK OJK – PT Resona Indonesia</h4>
+        <div class="role">System Analyst & Backend</div>
+        <div class="tech">PHP, JS, SQL Server, iReport</div>
+        <div>Integrasi sistem leasing dengan SLIK OJK.</div>
+      </div>
+      <div class="project-card">
+        <h4>WPR System – PT Wahyu Putra</h4>
+        <div class="role">System Analyst & Backend</div>
+        <div class="tech">PHP, JS, MySQL, iReport</div>
+        <div>Sistem bisnis tambang, HR, inventori, akuntansi.</div>
+      </div>
+      <div class="project-card">
+        <h4>Health Clinic – PT Borneo Mitra</h4>
+        <div class="role">System Analyst & Backend</div>
+        <div class="tech">PHP, JS, SQL Server</div>
+        <div>Manajemen pasien dan obat.</div>
+      </div>
+      <div class="project-card">
+        <h4>Palm Oil Plantation – PT Sarana Subur</h4>
+        <div class="role">System Analyst & Backend</div>
+        <div class="tech">PHP, JS, MySQL</div>
+        <div>Sistem perkebunan kelapa sawit.</div>
+      </div>
+    </div>
+    <p style="text-align: right; font-size: 12px; color: #999; margin-top: 16px;">* Proyek lainnya tersedia atas permintaan.</p>
+  </div>
+</div>
+</body>
+</html>
